@@ -19,11 +19,19 @@
 		}
 	},
 	"admin/vpn/zerotier/interface": {
-		"title": "Interface info",
+		"title": "Interface Info",
 		"order": 20,
 		"action": {
 			"type": "view",
 			"path": "zerotier/interface"
+		}
+	},
+	"admin/vpn/zerotier/devices": {
+		"title": "LAN Gateway",
+		"order": 25,
+		"action": {
+			"type": "view",
+			"path": "zerotier/devices"
 		}
 	},
 	"admin/vpn/zerotier/moon": {
@@ -34,20 +42,20 @@
 			"path": "zerotier/moon"
 		}
 	},
-	"admin/vpn/zerotier/controller": {
-		"title": "Network Controller",
+	"admin/vpn/zerotier/local-controller": {
+		"title": "Local Controller",
 		"order": 40,
 		"action": {
 			"type": "view",
-			"path": "zerotier/controller"
+			"path": "zerotier/network-controller"
 		}
 	},
-	"admin/vpn/zerotier/openwrt-controller": {
-		"title": "OpenWrt Controller",
+	"admin/vpn/zerotier/external-controller": {
+		"title": "External Controller",
 		"order": 50,
 		"action": {
 			"type": "view",
-			"path": "zerotier/openwrt-controller"
+			"path": "zerotier/controller"
 		}
 	}
 }
